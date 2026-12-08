@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:44:21+08:00",
+  "updated_at": "2026-12-09T01:59:49+08:00",
   "description": "苹果CMS V10 可用采集接口列表（实测可用）。资源站经常变更，建议定期重测。仅供学习研究。",
   "format": "MacCMS V10 JSON (api.php/provide/vod)",
   "usage": {
@@ -15,147 +15,147 @@
       "name": "巨量资源",
       "url": "https://api.juliang.live/api/provide/vod",
       "from": "jlm3u8",
-      "total_approx": 358833,
+      "total_approx": 359033,
       "status": "ok"
     },
     {
       "name": "暴风资源",
       "url": "https://bfzyapi.com/api.php/provide/vod/",
       "from": "bfzym3u8",
-      "total_approx": 174641,
+      "total_approx": 174699,
       "status": "ok"
     },
     {
       "name": "量子资源",
       "url": "https://cj.lziapi.com/api.php/provide/vod/",
       "from": "lzm3u8",
-      "total_approx": 167513,
+      "total_approx": 167651,
       "status": "ok"
     },
     {
       "name": "索尼资源",
       "url": "https://suoniapi.com/api.php/provide/vod/",
       "from": "snm3u8",
-      "total_approx": 150726,
+      "total_approx": 150760,
       "status": "ok"
     },
     {
       "name": "无尽资源",
       "url": "https://api.wujinapi.com/api.php/provide/vod/",
       "from": "wjm3u8",
-      "total_approx": 126867,
+      "total_approx": 126905,
       "status": "ok"
     },
     {
       "name": "闪电资源",
       "url": "http://sdzyapi.com/api.php/provide/vod/",
       "from": "sdm3u8",
-      "total_approx": 126658,
+      "total_approx": 126688,
       "status": "ok"
     },
     {
       "name": "光速资源",
       "url": "https://api.guangsuapi.com/api.php/provide/vod/",
       "from": "gsm3u8",
-      "total_approx": 120309,
+      "total_approx": 120401,
       "status": "ok"
     },
     {
       "name": "金鹰资源",
       "url": "http://jyzyapi.com/api.php/provide/vod/",
       "from": "jinyingm3u8",
-      "total_approx": 120294,
+      "total_approx": 120386,
       "status": "ok"
     },
     {
       "name": "素博资源",
       "url": "https://subocaiji.com/api.php/provide/vod/",
       "from": null,
-      "total_approx": 120231,
+      "total_approx": 120323,
       "status": "ok"
     },
     {
       "name": "红牛资源",
       "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "from": "hnm3u8",
-      "total_approx": 119716,
+      "total_approx": 119808,
       "status": "ok"
     },
     {
       "name": "豪华资源",
       "url": "https://hhzyapi.com/api.php/provide/vod/",
       "from": "hhm3u8",
-      "total_approx": 119399,
+      "total_approx": 119491,
       "status": "ok"
     },
     {
       "name": "虎牙资源",
       "url": "https://www.huyaapi.com/api.php/provide/vod/",
       "from": null,
-      "total_approx": 119233,
+      "total_approx": 119325,
       "status": "ok"
     },
     {
       "name": "极速资源",
       "url": "https://jszyapi.com/api.php/provide/vod/",
       "from": "jsm3u8",
-      "total_approx": 118640,
+      "total_approx": 118732,
       "status": "ok"
     },
     {
       "name": "优质资源",
       "url": "https://api.yzzy-api.com/inc/apijson.php",
       "from": null,
-      "total_approx": 111454,
+      "total_approx": 111485,
       "status": "ok"
     },
     {
       "name": "非凡资源",
       "url": "https://cj.ffzyapi.com/api.php/provide/vod/",
       "from": "ffm3u8",
-      "total_approx": 99485,
+      "total_approx": 99492,
       "status": "ok"
     },
     {
       "name": "魔都资源",
       "url": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "from": null,
-      "total_approx": 93049,
+      "total_approx": 93104,
       "status": "ok"
     },
     {
       "name": "如意资源",
       "url": "https://cj.rycjapi.com/api.php/provide/vod/",
       "from": null,
-      "total_approx": 91648,
+      "total_approx": 91716,
       "status": "ok"
     },
     {
       "name": "电影天堂资源",
       "url": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
       "from": "dyttm3u8",
-      "total_approx": 85509,
+      "total_approx": 85518,
       "status": "ok"
     },
     {
       "name": "天涯资源",
       "url": "https://tyyszyapi.com/api.php/provide/vod/",
       "from": "tym3u8",
-      "total_approx": 78130,
+      "total_approx": 78140,
       "status": "ok"
     },
     {
       "name": "U酷资源",
       "url": "https://api.ukuapi.com/api.php/provide/vod/",
       "from": null,
-      "total_approx": 61786,
+      "total_approx": 61821,
       "status": "ok"
     },
     {
       "name": "百度资源",
       "url": "https://api.apibdzy.com/api.php/provide/vod/",
       "from": "dbm3u8",
-      "total_approx": 49994,
+      "total_approx": 50005,
       "status": "ok"
     }
   ],
@@ -169,7 +169,7 @@
   ],
   "failed_at_test": [],
   "notes": [
-    "测试时间: 2026-12-08T09:44:21+08:00",
+    "测试时间: 2026-12-09T01:59:49+08:00",
     "total_approx 为接口返回的大致资源总量，仅供参考",
     "建议在苹果CMS后台「采集 → 自定义接口」中添加，接口类型选 json（XML源选 xml）",
     "部分站支持 /from/线路名/ 优化，例如量子: .../vod/from/lzm3u8/",
